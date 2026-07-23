@@ -3,7 +3,7 @@ import { AnimatedGradientText } from "@/components/ui/animated-gradient-text"
 
 export default function Page() {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const title: any = "Todo"
+  const title: any = "오늘의 할 일"
 
   return (
     <div className="flex min-h-svh justify-center p-6">
