@@ -1,18 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import type { Todo } from "@/lib/types";
 import { TodoItem } from "@/components/todo-item";
-
-function makeTodo(overrides: Partial<Todo> = {}): Todo {
-  return {
-    id: "1",
-    text: "테스트 할 일",
-    completed: false,
-    priority: "medium",
-    createdAt: 0,
-    ...overrides,
-  };
-}
+import { makeTodo } from "@/lib/todo-test-utils";
 
 describe("TodoItem", () => {
   it("할 일 텍스트를 렌더링한다", () => {
